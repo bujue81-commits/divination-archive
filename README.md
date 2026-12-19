@@ -6,4 +6,4 @@
 
 ## 書目
 
-- 《兒易外儀》校本：倪元璐撰。卷首及十五卷已完成初校，校本檔案尚未入庫。
+- 《兒易外儀》校本：倪元璐撰。卷首及十五卷已完成初校，[Word](https://github.com/bujue81-commits/divination-archive/releases/download/eryi-waiyi-v0.1/eryi-waiyi-full.docx) · [PDF（211 頁）](https://github.com/bujue81-commits/divination-archive/releases/download/eryi-waiyi-v0.1/eryi-waiyi-full.pdf) · [初校版本](https://github.com/bujue81-commits/divination-archive/releases/tag/eryi-waiyi-v0.1)。
